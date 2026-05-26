@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head >
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sendero del Samurai Caído – Game Dev Process</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&family=Noto+Serif+JP:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+
+<!-- ─── FONDO FIJO ─── -->
+<div id="fondo-fijo" style="position:fixed;top:0;left:0;width:100vw;height:100vh;background-image:url('/public/img/Fondo2.png');background-size:cover;background-position:center center;background-repeat:no-repeat;z-index:-2;pointer-events:none;"></div>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ─── NAVBAR ─── -->
+<nav id="navbar">
+  <a href="#inicio" class="nav-logo">Ultimo Samurai<span>侍</span></a>
+  <ul class="nav-links">
+    <li><a href="#inicio">Inicio</a></li>
+    <li class="nav-dropdown-wrap">
+      <a href="#bitacora" class="nav-dropdown-trigger">
+        Bitácora
+        <svg class="dropdown-arrow" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </a>
+      <ul class="nav-dropdown">
+        <li><a href="#semana-6">Semana 6</a></li>
+        <li><a href="#semana-7">Semana 7</a></li>
+        <li><a href="#semana-8">Semana 8</a></li>
+        <li><a href="#semana-9">Semana 9</a></li>
+        <li><a href="#semana-10">Semana 10</a></li>
+        <li><a href="#semana-11">Semana 11</a></li>
+        <li><a href="#semana-12">Semana 12</a></li>
+        <li><a href="#semana-13">Semana 13</a></li>
+        <li><a href="#semana-14">Semana 14</a></li>
+        <li><a href="#semana-15">Semana 15</a></li>
+        <li><a href="#semana-16">Semana 16</a></li>
+      </ul>
+    </li>
+    <li><a href="#gameplay">Gameplay</a></li>
+    <li><a href="#personajes">Personajes</a></li>
+    <li><a href="#media">Media</a></li>
+    <li><a href="#equipo">Equipo</a></li>
+  </ul>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="inicio">
+
+  <!-- LAYER 0: Sky -->
+  <div class="parallax-layer layer-sky" data-speed="0.05"></div>
+  <video class="layer-video" autoplay muted loop playsinline>
+    <source src="public/img/VideoPag-video.mp4" type="video/mp4">
+    Tu navegador no soporta video automatizado.
+  </video>
+
+  <!-- Rain container -->
+  <div id="rain" style="position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:3"></div>
+
+  <!-- Particles -->
+  <div class="particles" id="particles" style="z-index:4"></div>
+
+  <!-- Hero Content -->
+  <div class="hero-content" style="z-index:5">
+    <p class="hero-eyebrow">Proyecto de Desarrollo</p>
+    <h1 class="hero-title">Game Development<br><em>Process</em></h1>
+    <p class="hero-subtitle">Explorando el desarrollo de Sendero del Samurai Caído</p>
+    <a href="#bitacora" class="hero-btn">Ver proceso</a>
+  </div>
+
+  <div class="hero-scroll-hint" style="z-index:5">
+    <div class="scroll-line"></div>
+    Desplazar
+  </div>
+</section>
+
+<!-- ─── BITÁCORA ─── -->
+<div class="section-wrap">
+<section id="bitacora">
+  <div class="section-header fade-in">
+    <span class="section-tag">Diario de desarrollo</span>
+    <h2 class="section-title">Bitacora del <span>Proceso</span></h2>
+  </div>
+
+  <!-- Week 6 -->
+  <div class="week-card w6 fade-in">
+    <div class="week-card-inner" id="semana-6">
+      <div class="week-number">06</div>
+      <p class="week-label">Semana 6 · Assets & Atmósfera</p>
+      <h3 class="week-title">Búsqueda y Selección de Assets</h3>
+      <p class="week-text">
+        Durante esta semana, nuestro compañero que fue el de la historia se enfocó en la búsqueda y selección de assets para el videojuego. Exploró distintos recursos visuales y sonoros que permitieron construir la atmósfera del primer nivel, Sendero del Samurai Caído. La intención era encontrar personajes, escenarios y animaciones que reflejaran el tono contemplativo y espiritual de la historia, Se buscaron los personajes en Devianart. Se seleccionaron assets de bosques con una estética oscura y mística, así como sonidos ambientales de naturaleza y efectos sutiles para los momentos clave. Esta fase fue crucial para sentar las bases visuales y sonoras del juego, asegurando que cada elemento seleccionado contribuyera a la inmersión y coherencia del universo narrativo que se está construyendo.
+      </p>
+      <div class="evidence-zone">
+        <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
+          <div class="evidence-placeholder">
+            <video width="100%" height="100%" controls muted loop playsinline>
+              <source src="public/img/seleccionAssets - Trim.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+          </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Week 7 -->
+  <div class="week-card w7 fade-in">
+    <div class="week-card-inner" id="semana-7">
+      <div class="week-number">07</div>
+      <p class="week-label">Semana 7 · Narrativa & Mecánicas</p>
+      <h3 class="week-title">Estructura Narrativa e Implementación</h3>
+      <p class="week-text">
+       El trabajo de esta semana se centró en afianzar la estructura narrativa y la implementación inicial de mecánicas. Se conversó con mayor detalle el flujo del nivel: desde el inicio en la casa de Takeshi, pasando por el recorrido por el bosque, el encuentro con Akane dentro del túnel sin salida, hasta la transición al tutorial de combate mediante el portal. Se definieron los momentos clave de diálogo y las condiciones para activar eventos. En paralelo, se comenzaron a añadir los primeros scripts de control para el personaje como la de caminar, correr.
+      </p>
+      <div class="evidence-zone">
+        <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
+          <div class="evidence-placeholder">
+            <video width="100%" height="100%" controls muted loop playsinline>
+              <source src="public/img/Semana07DocYScript.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+          </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Week 8 -->
+  <div class="week-card w8 fade-in">
+    <div class="week-card-inner" id="semana-8">
+      <div class="week-number">08</div>
+      <p class="week-label">Semana 8 · Combate & Diálogos</p>
+      <h3 class="week-title">Scripts de Combate, Efectos y Guion</h3>
+      <p class="week-text">
+        En esta semana se avanzó en 3 frentes importantes: el desarrollo del script de combate con Katana y la animación, los efectos visuales asociados a la katana de Takeshi y la escritura del guion de diálogos entre los personajes. Se crearon efectos de partículas y destellos sutiles para los ataques básicos, cuidando que fueran perceptibles dentro del rango de visión reducida. Estos efectos buscan transmitir la precisión del samurái incluso en su condición limitada. Por otro lado, se redactaron los diálogos del encuentro con Akane, estableciendo el trato en torno al artefacto Gema del Samurai Carmesí. Los textos explicativos se incorporaron directamente en el flujo del nivel para que el jugador comprenda el funcionamiento de la visión reducida y la ayuda de emergencia que otorga la gema, todo dentro del contexto narrativo de aceptación y adaptación del personaje.
+      </p>
+      <div class="evidence-zone">
+        <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
+          <div class="evidence-placeholder">
+            <video width="100%" height="100%" controls muted loop playsinline>
+              <source src="public/img/Semana08KatanaYAnimacion.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+          </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Week 9 -->
+  <div class="week-card w7 fade-in">
+    <div class="week-card-inner" id="semana-9">
+      <div class="week-number">09</div>
+      <p class="week-label">Semana 9 · BARRAS, MENÚ WEB Y PERSECUCIÓN</p>
+      <h3 class="week-title">HUD, Menú, Web y Comportamiento Enemigo</h3>
+      <p class="week-text">
+        Durante esta semana se metieron las barras de vida tanto del enemigo como la del samurái, junto con la barra de defensa de Takeshi. Estas ya están funcionales: la barra de vida y la de defensa del samurái disminuyen correctamente cuando el enemigo logra atacar, permitiendo que el jugador reciba retroalimentación inmediata del daño recibido. También se organizó el menú principal del videojuego, definiendo sus opciones básicas y conectándolo con la escena inicial del nivel. Además, se comenzó con el proceso de creación de la página web del videojuego, donde se irán alojando las bitácoras y su contenido para documentar el desarrollo. Por otro lado, se agregaron las animaciones de correr y ataque al enemigo básico, y se implementó su comportamiento de persecución: ahora el enemigo persigue al samurái cuando este entra en el rango de distancia establecido, haciendo que los combates sean más dinámicos y que el jugador deba gestionar el espacio y la posición con cuidado.
+      </p>
+      <div class="evidence-zone">
+        <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
+          <div class="evidence-placeholder">
+            <video width="100%" height="100%" controls muted loop playsinline>
+              <source src="public/img/Semana09DañoSamurai.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+          </div>
+      </div>
+    </div>
+  </div>
+
+  <!--Week 10--->
+<div class="week-card w10 fade-in">
+    <div class="week-card-inner" id="semana-10">
+      <div class="week-number">10</div>
+      <p class="week-label">Semana 10 · TEASER, VOCES IA Y MONTAJE</p>
+      <h3 class="week-title">Teaser, Diálogos con IA, Animaciones y <br> Edición de Video</h3>
+      <p class="week-text">
+        Durante esta semana se desarrolló el teaser de El Último Samurái. Se organizaron las escenas en Unity, se ajustaron las animaciones en Blender y se descargaron nuevos assets, incluyendo otro personaje que funciona como enemigo. También se escribió el guión de la narrativa del teaser, se buscaron herramientas de inteligencia artificial para generar las voces de los personajes y se integraron dichas voces en Unity, procurando que los diálogos coincidieran con las animaciones y el ritmo del montaje. Posteriormente, se grabó escena por escena, se exportó el material a un motor de edición de video, se añadieron efectos visuales y el logo del proyecto, se organizó la secuencia final y se envió el video.
+      </p>
+      <div class="evidence-zone">
+        <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
+          <div class="evidence-placeholder">
+            <video width="100%" height="100%" controls muted loop playsinline>
+              <source src="public/img/semana10Teaser.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+          </div>
+      </div>
+    </div>
+  </div>
+
+  <!--Week 11--->
+  <div class="week-card w7 fade-in">
+    <div class="week-card-inner" id="semana-11">
+      <div class="week-number">11</div>
+      <p class="week-label">Semana 11 · VISIÓN REDUCIDA, MENÚ DINÁMICO Y COMBATE</p>
+      <h3 class="week-title">Efecto de Visión Reducida, Menú con <br/>Animación y Estilo de Combate</h3>
+      <p class="week-text">
+        Durante esta semana se comenzó a implementar en Unity el efecto de visión reducida del personaje principal, Takeshi, un elemento clave para transmitir su condición limitada y la atmósfera contemplativa del juego. En paralelo, se ajustó el menú principal: se configuraron sus respectivos botones, se definieron las tipografías y se añadieron animaciones a la cámara para generar un efecto de movimiento en el fondo, dotando al menú de mayor dinamismo y cohesión estética. Por otro lado, se acomodaron las animaciones de combate tanto de Takeshi como de los demás personajes, incluidos los enemigos, y se definió el estilo visual de los botones de combate para mantener la identidad artística del proyecto.
+      </p>
+      <div class="evidence-zone">
+        <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
+          <div class="evidence-placeholder">
+            <video width="100%" height="100%" controls muted loop playsinline>
+              <source src="public/img/Semana11VisionReducida.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+          </div>
+      </div>
+    </div>
+  </div>
+
+    <!--Week 12--->
+  <div class="week-card w10 fade-in">
+    <div class="week-card-inner" id="semana-12">
+      <div class="week-number">12</div>
+      <p class="week-label">Semana 12 · WEB, MODELOS 3D Y EXPORTACIÓN</p>
+      <h3 class="week-title">Ajustes de Estilo, Actualización de Bitácoras <br> e Integración de Modelos 3D</h3>
+      <p class="week-text">
+        Durante esta semana se realizaron ajustes a la página web del proyecto: se unificaron los colores y estilos visuales, y se modificó la presentación del equipo de desarrollo. También se actualizaron las bitácoras publicadas. Por otro lado, se investigó cómo subir y exportar modelos 3D a la página web, se preparó el espacio destinado para alojarlos, se exportaron los modelos 3D con sus respectivas texturas y animaciones, y se adjuntaron a la página. Finalmente, la web se subió a una plataforma en línea para poder compartirla mediante un enlace.
+      </p>
+      <div class="evidence-zone">
+        <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
+          <div class="evidence-placeholder">
+            <video width="100%" height="100%" controls muted loop playsinline>
+              <source src="public/img/Modelos3DYWeb.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+          </div>
+      </div>
+    </div>
+  </div>
+
+    <!--Week 13--->
+  <div class="week-card w7 fade-in">
+    <div class="week-card-inner" id="semana-13">
+      <div class="week-number">13</div>
+      <p class="week-label">Semana 13 · VOCES, DIÁLOGOS Y ANIMACIONES</p>
+      <h3 class="week-title">Animaciones, Voces, Botones de Audio y Video</h3>
+      <p class="week-text">
+        Durante esta semana se realizó la búsqueda de dos animaciones adicionales y su adaptación a los personajes correspondientes. También se construyó una frase o diálogo corto para ser incluido en la página web del proyecto junto a los personajes. Por otro lado, se buscaron las voces para los cuatro personajes del juego para implementarla en los botones junto a los personajes, se hicieron ajustes en la página para implementar botones que permitieran reproducir el audio de cada personaje, y se probó su correcto funcionamiento. Finalmente, se agregó un video correspondiente a una de las semanas de la bitácora.
+      </p>
+          <div class="evidence-zone">
+        <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
+          <div class="evidence-placeholder">
+            <video width="100%" height="100%" controls muted loop playsinline>
+              <source src="public/img/Semana13Page.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+          </div>
+      </div>
+    </div>
+  </div>
+
+  <!--Week 14--->
+  <div class="week-card w10 fade-in">
+    <div class="week-card-inner" id="semana-14">
+      <div class="week-number">14</div>
+      <p class="week-label">Semana 14 · MENÚ, HABILIDADES Y CAMBIO DE PLATAFORMA</p>
+      <h3 class="week-title">Ajustes de Menú, Árbol de Habilidades y Migración a Vercel</h3>
+      <p class="week-text">
+       Durante esta semana se hicieron ajustes en el menú del juego y se realizaron correcciones en el fondo del menú para eliminar el aspecto pixelado. También se trabajó en el árbol de habilidades: se crearon e incorporaron los logos correspondientes a cada habilidad, y se comenzó a desarrollar la animación visual para el desbloqueo de habilidades. Esto implica que, mientras una habilidad permanece bloqueada, se muestra en color gris; cuando está disponible, cambia a color.
+En cuanto a la página web, se cambió de plataforma de alojamiento (de Netlify a Vercel) para mejorar el funcionamiento, rendimiento, estabilidad y velocidad del sitio.
+      </p>
+      <div class="evidence-zone">
+        <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
+          <div class="evidence-placeholder">
+            <video width="100%" height="100%" controls muted loop playsinline>
+              <source src="public/img/Semana14Ataquesnumydemas.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+          </div>
+      </div>
+    </div>
+  </div>
+
+    <!--Week 15--->
+  <div class="week-card w7 fade-in">
+    <div class="week-card-inner" id="semana-15">
+      <div class="week-number">15</div>
+      <p class="week-label">Semana 15 · ÁRBOL, MENÚ DE PERSONAJE Y COMBATE</p>
+<h3 class="week-title">Finalización del Árbol de Habilidades, Character Menu, Daños, Efectos y Voces de Ataque</h3>
+
+<p class="week-text">Durante esta semana se realizaron ajustes al árbol de habilidades hasta su finalización. Además, se creó el character menu, un apartado que contendrá el árbol de habilidades, las estadísticas y subestadísticas del samurái, así como los artefactos. También se implementaron los números de daño (daño flotante), efectos visuales para los ataques y nuevas animaciones. Se llevaron a cabo correcciones importantes en los códigos relacionados con la vida del personaje, la defensa y la vida de los enemigos. Por último, se incorporaron líneas de voz para los ataques.</p>
+      <div class="evidence-zone">
+        <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
+          <div class="evidence-placeholder">
+            <video width="100%" height="100%" controls muted loop playsinline>
+              <source src="public/img/Semana15Prueba.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
+          </div>
+      </div>
+    </div>
+  </div>
+
+  <!--Week 16--->
+  <div class="week-card w10 fade-in">
+    <div class="week-card-inner" id="semana-16">
+      <div class="week-number">16</div>
+      <p class="week-label">Semana 16 · AJUSTES FINALES, AKANE Y ULTIMATES</p>
+      <h3 class="week-title">Animaciones, Persecución de Akane, <br> Ultimates y Grabación</h3>
+      <p class="week-text">
+       Durante esta semana se realizaron los toques finales al desarrollo del juego. Se implementaron más animaciones tanto para los enemigos como para el samurái, perfeccionando la fluidez del combate. También se añadió un efecto visual en las piernas de Akane, y se programó su comportamiento para que persiga al samurái y desaparezca cuando el enemigo se acerque. En el momento de la pelea, al activar la habilidad definitiva (ultimate) del samurái, este ejecuta una animación especial que inflige daño al enemigo. Además, cuando sea necesario, aparecerá un botón de ayuda para invocar a Akane, quien utilizará su propia ultimate para dañar al enemigo. Por último, se realizaron las grabaciones del gameplay.
+      </p>
+      <div class="evidence-zone">
+        <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
+          <div class="evidence-placeholder">
+          </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ -->
+<!-- NUEVO: Divisor antes de la sección Gameplay            -->
+<!-- ═══════════════════════════════════════════════════════ -->
+<div class="section-divider">
+  <div class="divider-symbol">刀</div>
+</div>
+
+
+<!-- ══ SECCIÓN GAMEPLAY ══ -->
+<!-- id="gameplay" — el menú "Gameplay" apunta aquí -->
+<div class="section-wrap">
+<section id="gameplay">
+
+  <div class="section-header fade-in">
+    <span class="section-tag">En acción</span>
+    <h2 class="section-title">Game<span>play</span></h2>
+    <p class="gameplay-subtitle">Mira cómo cobra vida Sendero del Samurai Caído</p>
+  </div>
+
+  <!-- EDITADO: se quitó el carrusel — ahora es un único video centrado -->
+  <div class="gameplay-video-wrap fade-in">
+    <div class="gameplay-video-inner">
+
+      <!-- ETIQUETA: pon aquí tu video -->
+      <!-- Para archivo local: cambia src="video/gameplay.mp4" -->
+      <!-- Para YouTube: reemplaza el <video> por:
+           <iframe src="https://www.youtube.com/embed/TU_ID"
+                   frameborder="0" allowfullscreen class="gameplay-iframe"></iframe> -->
+      <video
+        class="gameplay-video"
+        controls
+        preload="none"
+        src="video/gameplay.mp4">
+        Tu navegador no soporta video HTML5.
+      </video>
+
+      <!-- Barra inferior decorativa -->
+      <div class="gameplay-video-bar">
+        <span class="gameplay-video-tag">Gameplay</span>
+        <span class="gameplay-video-title">Sendero del Samurai Caído — Demo</span>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+</div>
+<!-- FIN sección Gameplay -->
+
+
+
+<!-- ─── DIVIDER ─── -->
+<div class="section-divider">
+  <div class="divider-symbol">侍</div>
+</div>
+
+<!-- ─── PERSONAJES ─── -->
+<div class="section-wrap">
+<section id="personajes">
+  <div class="section-header fade-in">
+    <span class="section-tag">El universo del juego</span>
+    <h2 class="section-title">Los <span>Personajes</span></h2>
+  </div>
+
+  <!-- ══ FILA 1: Protagonistas ══ -->
+
+  <div class="chars-row chars-row-2">
+
+    <!-- ── Takeshi ── -->
+    <div class="char-card takeshi fade-in">
+      <div class="char-img">
+        <model-viewer
+          src="public/models/SAMURAI.glb"
+          camera-controls autoplay shadow-intensity="1"
+          style="width:100%; height:100%; background:transparent;">
+        </model-viewer>
+      </div>
+      <div class="char-info">
+        <p class="char-role">El último samurái</p>
+        <h3 class="char-name">Takeshi Kurogane</h3>
+        <p class="char-desc">El último sobreviviente de su clan. Perdió la vista tras una brutal batalla, pero en la oscuridad encontró un nuevo poder. Ciego, letal e implacable, su camino está marcado por un destino que aún no comprende.</p>
+        <div class="char-glow"></div>
+      </div>
+
+      <div class="char-audio-wrap">
+        <button class="char-audio-btn takeshi-btn"
+                data-audio="audio/takeshi_voz.mp3"
+                aria-label="Escuchar voz de Takeshi">
+          <!-- Ícono speaker (SVG inline para no depender de librerías) -->
+          <svg class="audio-icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <!-- Ícono de pausa (oculto por defecto, se muestra mientras suena) -->
+          <svg class="audio-icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="display:none">
+            <rect x="6" y="4" width="4" height="16"></rect>
+            <rect x="14" y="4" width="4" height="16"></rect>
+          </svg>
+          <span class="audio-btn-label">Escuchar</span>
+        </button>
+      </div>
+      <!-- NUEVO: Elemento audio invisible — src apunta al archivo de voz -->
+      <audio class="char-audio" src="public/audio/Takeshi.mp3" preload="none"></audio>
+    </div>
+
+    <!-- ── Akane ── -->
+    <div class="char-card akane fade-in">
+      <div class="char-img">
+        <model-viewer
+          src="public/models/AKANE.glb"
+          camera-controls autoplay shadow-intensity="1"
+          camera-target="-2m 1m 0m" camera-orbit="0deg 75deg 1.2m"
+          style="width:100%; height:100%; background:transparent;">
+        </model-viewer>
+      </div>
+      <div class="char-info">
+        <p class="char-role">Emisaria del destino</p>
+        <h3 class="char-name">Akane</h3>
+        <p class="char-desc">Una entidad de naturaleza incierta, entre lo demoníaco y lo divino. Es la guía que acompaña a Takeshi en su travesía a través del bosque, observando y moldeando el hilo del destino.</p>
+        <div class="char-glow"></div>
+      </div>
+
+      <div class="char-audio-wrap">
+        <button class="char-audio-btn akane-btn"
+                data-audio="audio/akane_voz.mp3"
+                aria-label="Escuchar voz de Akane">
+          <svg class="audio-icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg class="audio-icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="display:none">
+            <rect x="6" y="4" width="4" height="16"></rect>
+            <rect x="14" y="4" width="4" height="16"></rect>
+          </svg>
+          <span class="audio-btn-label">Escuchar</span>
+        </button>
+      </div>
+      <audio class="char-audio" src="public/audio/Akane.mp3" preload="none"></audio>
+    </div>
+
+  </div>
+
+  <div class="chars-row chars-row-2">
+
+    <!-- ── Cazadora de lo Divino ── -->
+    <div class="char-card spirit fade-in">
+      <div class="char-img">
+        <model-viewer
+          src="public/models/CAZADORA.glb"
+          camera-controls autoplay shadow-intensity="1"
+          style="width:100%; height:100%; background:transparent;">
+        </model-viewer>
+      </div>
+      <div class="char-info">
+        <p class="char-role">Enemiga</p>
+        <h3 class="char-name">Cazadora de lo divino</h3>
+        <p class="char-desc">Una entidad ancestral, más antigua que el propio bosque. Custodia el acceso al anillo del bosque sagrado. Poco se sabe de ella, salvo que su poder es insondable y su presencia, absoluta.</p>
+        <div class="char-glow"></div>
+      </div>
+
+      <div class="char-audio-wrap">
+        <button class="char-audio-btn spirit-btn"
+                data-audio="audio/cazadora_voz.mp3"
+                aria-label="Escuchar voz de la Cazadora">
+          <svg class="audio-icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg class="audio-icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="display:none">
+            <rect x="6" y="4" width="4" height="16"></rect>
+            <rect x="14" y="4" width="4" height="16"></rect>
+          </svg>
+          <span class="audio-btn-label">Escuchar</span>
+        </button>
+      </div>
+      <audio class="char-audio" src="public/audio/Cazadora.mp3" preload="none"></audio>
+    </div>
+
+    <!-- ── El Coronado ── -->
+    <div class="char-card spirit fade-in">
+      <div class="char-img">
+        <model-viewer
+          src="public/models/CORONADO.glb"
+          camera-controls autoplay shadow-intensity="1"
+          camera-orbit="0deg 75deg 2m"
+          style="width:100%; height:100%; background:transparent;">
+        </model-viewer>
+      </div>
+      <div class="char-info">
+        <p class="char-role">Enemigo Final</p>
+        <h3 class="char-name">El Coronado</h3>
+        <p class="char-desc">Una entidad ancestral, más antigua que el propio bosque. Custodia el acceso al anillo del bosque sagrado. Poco se sabe de él, salvo que su poder es insondable y su presencia, absoluta.</p>
+        <div class="char-glow"></div>
+      </div>
+      <!-- NUEVO: Botón de audio El Coronado -->
+      <div class="char-audio-wrap">
+        <button class="char-audio-btn spirit-btn"
+                data-audio="audio/coronado_voz.mp3"
+                aria-label="Escuchar voz de El Coronado">
+          <svg class="audio-icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+          <svg class="audio-icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="display:none">
+            <rect x="6" y="4" width="4" height="16"></rect>
+            <rect x="14" y="4" width="4" height="16"></rect>
+          </svg>
+          <span class="audio-btn-label">Escuchar</span>
+        </button>
+      </div>
+      <audio class="char-audio" src="public/audio/Coronado.mp3" preload="none"></audio>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ─── DIVIDER ─── -->
+<div class="section-divider">
+  <div class="divider-symbol">刀</div>
+</div>
+
+<!-- ─── MEDIA ─── -->
+<div class="section-wrap">
+<section id="media">
+  <div class="section-header fade-in">
+    <span class="section-tag">Capturas & Videos</span>
+    <h2 class="section-title">Galería <span>Media</span></h2>
+    <p class="gameplay-subtitle">Desliza para explorar el universo visual del juego</p>
+  </div>
+
+  <!-- ══ CARRUSEL MEDIA ══ -->
+  <!-- NUEVO: carrusel con slides que muestran imagen/video real -->
+  <div class="media-carousel-wrap fade-in">
+
+    <!-- Contador de slides -->
+    <div class="carousel-counter">
+      <span id="media-current">1</span>
+      <span class="carousel-sep">·</span>
+      <span id="media-total">5</span>
+    </div>
+
+    <!-- Fila: flecha | ventana | flecha -->
+    <div class="carousel-row">
+
+      <!-- Flecha izquierda -->
+      <button class="carousel-arrow media-prev" id="media-prev" aria-label="Imagen anterior">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <!-- Ventana del carrusel — overflow:hidden esconde slides fuera de vista -->
+      <div class="carousel-window media-window">
+        <!-- Track con position:relative y altura fija para evitar el bug de colapso -->
+        <div class="media-track" id="media-track">
+
+          <!-- ── SLIDE 1 ── -->
+          <!-- Reemplaza el contenido de .media-slide-content con tu imagen/video -->
+          <div class="media-slide active-slide">
+            <div class="media-slide-content">
+              <!-- ETIQUETA: pon aquí tu imagen o video -->
+              <!-- Ejemplo imagen: <img src="img/captura1.jpg" alt="Gameplay"> -->
+
+              <div class="media-slide-placeholder m1">
+                <video src="public/img/Modelos3DYWeb.mp4" controls></video>
+              </div>
+              <div class="media-slide-info">
+                <span class="media-slide-tag">Videos</span>
+                <span class="media-slide-title">Inicio del nivel — Sendero del Bosque</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── SLIDE 2 ── -->
+          <div class="media-slide">
+            <div class="media-slide-content">
+              <div class="media-slide-placeholder m2">
+                <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <rect width="600" height="340" fill="#040b1a"/>
+                  <circle cx="300" cy="130" r="70" fill="none" stroke="#5c94e8" stroke-opacity="0.1" stroke-width="30"/>
+                  <ellipse cx="300" cy="130" rx="20" ry="20" fill="#5c94e8" fill-opacity="0.3"/>
+                  <ellipse cx="300" cy="130" rx="6" ry="6" fill="#c6dcf2" fill-opacity="0.8"/>
+                </svg>
+              </div>
+              <div class="media-slide-info">
+                <span class="media-slide-tag">Encuentro</span>
+                <span class="media-slide-title">Akane — Emisaria del destino</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── SLIDE 3 ── -->
+          <div class="media-slide">
+            <div class="media-slide-content">
+              <div class="media-slide-placeholder m3">
+                <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <rect width="600" height="340" fill="#0e0804"/>
+                  <line x1="100" y1="280" x2="500" y2="60" stroke="#e76f51" stroke-opacity="0.3" stroke-width="4"/>
+                  <line x1="100" y1="280" x2="500" y2="60" stroke="#c6dcf2" stroke-opacity="0.08" stroke-width="12"/>
+                  <circle cx="460" cy="75" r="5" fill="#e76f51" fill-opacity="0.7"/>
+                  <circle cx="440" cy="95" r="3" fill="#e76f51" fill-opacity="0.5"/>
+                  <circle cx="475" cy="90" r="2" fill="#c6dcf2" fill-opacity="0.6"/>
+                  <circle cx="420" cy="65" r="2.5" fill="#c6dcf2" fill-opacity="0.4"/>
+                </svg>
+              </div>
+              <div class="media-slide-info">
+                <span class="media-slide-tag">Combate</span>
+                <span class="media-slide-title">Efectos de Katana — Destellos de combate</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── SLIDE 4 ── -->
+          <div class="media-slide">
+            <div class="media-slide-content">
+              <div class="media-slide-placeholder m4">
+                <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <rect width="600" height="340" fill="#050c0a"/>
+                  <polygon points="60,340 95,140 130,340" fill="#040c10"/>
+                  <polygon points="120,340 165,110 210,340" fill="#060e12"/>
+                  <polygon points="390,340 435,130 480,340" fill="#040c10"/>
+                  <polygon points="460,340 505,150 550,340" fill="#060e12"/>
+                  <ellipse cx="300" cy="300" rx="120" ry="18" fill="#5f8f7a" fill-opacity="0.07"/>
+                </svg>
+              </div>
+              <div class="media-slide-info">
+                <span class="media-slide-tag">Escenario</span>
+                <span class="media-slide-title">El Bosque Sagrado — Nivel 01</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── SLIDE 5 ── -->
+          <div class="media-slide">
+            <div class="media-slide-content">
+              <div class="media-slide-placeholder m5">
+                <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+                  <rect width="600" height="340" fill="#040b1a"/>
+                  <text x="300" y="200" text-anchor="middle" font-family="serif" font-size="180" fill="#5c94e8" fill-opacity="0.06">刀</text>
+                  <rect x="0" y="260" width="600" height="1" fill="#5c94e8" fill-opacity="0.1"/>
+                </svg>
+              </div>
+              <div class="media-slide-info">
+                <span class="media-slide-tag">Arte</span>
+                <span class="media-slide-title">Diseño de Personajes — Concept Art</span>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- fin media-track -->
+      </div><!-- fin carousel-window -->
+
+      <!-- Flecha derecha -->
+      <button class="carousel-arrow media-next" id="media-next" aria-label="Siguiente imagen">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+
+    </div><!-- fin carousel-row -->
+
+    <!-- Dots de navegación -->
+    <div class="carousel-dots" id="media-dots"></div>
+
+  </div><!-- fin media-carousel-wrap -->
+
+</section>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ -->
+<!-- Sección Equipo de Desarrollo               -->
+<!-- ═══════════════════════════════════════════════════ -->
+
+<!-- Divisor decorativo antes de la sección -->
+<div class="section-divider">
+  <div class="divider-symbol">侍</div>
+</div>
+
+<!-- Sección principal con id="equipo" para que el nav la encuentre -->
+<section id="equipo" class="section-wrap">
+
+  <!-- Encabezado de sección con animación fade-in -->
+  <div class="section-header fade-in">
+    <span class="section-tag">Detrás del juego</span>
+    <h2 class="section-title">Equipo de <span>Desarrollo</span></h2>
+  </div>
+
+  <!-- Contenedor de las 4 tarjetas de equipo en fila -->
+  <div class="equipo-grid">
+
+    <!-- ── TARJETA 1: Harold ── -->
+    <!-- NUEVO: clase equipo-card con drop-in-1 para animación escalonada -->
+    <div class="equipo-card drop-in drop-in-1">
+
+      <!-- Marco decorativo estilo pergamino/panel vertical -->
+      <div class="equipo-frame">
+
+        <!-- Imagen del integrante — reemplaza src con tu foto -->
+        <img src="public/img/AlexanderArce.png" alt="Harold Alexander Arce Casanova" class="equipo-foto">
+
+        <!-- Adornos de esquinas estilo kanji/ornamental -->
+        <div class="equipo-corner tl"></div>
+        <div class="equipo-corner tr"></div>
+        <div class="equipo-corner bl"></div>
+        <div class="equipo-corner br"></div>
+
+        <!-- Panel verde que aparece al hacer hover -->
+        <div class="equipo-overlay">
+          <!-- Rol de la persona -->
+          <span class="equipo-rol">Programación, animaciones & Combate</span>
+          <!-- Nombre completo -->
+          <h3 class="equipo-nombre">Harold Alexander<br>Arce Casanova</h3>
+          <!-- Lo que hizo en el proyecto -->
+          <p class="equipo-hizo">Scripts de movimiento, animaciones, combate con katana, efectos de partículas y sistema de visión reducida.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── TARJETA 2: Valentina ── -->
+    <!-- NUEVO: drop-in-2 para que caiga con un pequeño retraso -->
+    <div class="equipo-card drop-in drop-in-2">
+      <div class="equipo-frame">
+        <img src="public/img/ValentinaMonteroZ.png" alt="Valentina Montero Zapata" class="equipo-foto">
+        <div class="equipo-corner tl"></div>
+        <div class="equipo-corner tr"></div>
+        <div class="equipo-corner bl"></div>
+        <div class="equipo-corner br"></div>
+        <div class="equipo-overlay">
+          <span class="equipo-rol">Diseño Visual & Web</span>
+          <h3 class="equipo-nombre">Valentina<br>Montero Zapata</h3>
+          <p class="equipo-hizo">Diseño de la página web, efectos visuales del juego y coherencia estética del proyecto.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── TARJETA 3: Juan Miguel ── -->
+    <!-- NUEVO: drop-in-3 con tercer retraso -->
+    <div class="equipo-card drop-in drop-in-3">
+      <div class="equipo-frame">
+        <img src="/public/img/Miguel.png" alt="Juan Miguel Gomez Moncada" class="equipo-foto">
+        <div class="equipo-corner tl"></div>
+        <div class="equipo-corner tr"></div>
+        <div class="equipo-corner bl"></div>
+        <div class="equipo-corner br"></div>
+        <div class="equipo-overlay">
+          <span class="equipo-rol">Diseño Narrativo & Assets</span>
+          <h3 class="equipo-nombre">Juan Miguel<br>Gomez Moncada</h3>
+          <p class="equipo-hizo">Búsqueda y selección de assets visuales y sonoros. Construcción de la atmósfera del nivel.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── TARJETA 4: Maria Paula ── -->
+    <!-- NUEVO: drop-in-4 con mayor retraso para efecto en cascada -->
+    <div class="equipo-card drop-in drop-in-4">
+      <div class="equipo-frame">
+        <img src="/public/img/MariaPaula.png" alt="Maria Paula Salazar Fresneda" class="equipo-foto">
+        <div class="equipo-corner tl"></div>
+        <div class="equipo-corner tr"></div>
+        <div class="equipo-corner bl"></div>
+        <div class="equipo-corner br"></div>
+        <div class="equipo-overlay">
+          <span class="equipo-rol">Narrativa & Mecánicas</span>
+          <h3 class="equipo-nombre">Maria Paula<br>Salazar Fresneda</h3>
+          <p class="equipo-hizo">Definición del flujo narrativo del nivel, diálogos y condiciones de eventos del juego.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+
+<footer id="pie-de-pagina">
+  <span class="footer-kanji">侍 刀 魂</span>
+  <div class="footer-logo">Sendero del Samurai Caído</div>
+  <p class="footer-tagline">Un viaje contemplativo hacia la aceptación y el combate</p>
+
+  <p class="footer-team-label">· Equipo de Desarrollo ·</p>
+  <div class="team-grid">
+    <span class="team-name">Harold Alexander Arce Casanova</span>
+    <span class="team-name">Valentina Montero Zapata</span>
+    <span class="team-name">Juan Miguel Gomez Moncada</span>
+    <span class="team-name">Maria Paula Salazar Fresneda</span>
+  </div>
+
+  <div class="footer-bottom">
+    &copy; 2026 · Sendero del Samurai Caído · Proyecto de Desarrollo de Videojuego
+  </div>
+</footer>
+
+<script>
+  // ─── Cursor ───
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursorRing');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+  document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
+  function animCursor() {
+    cursor.style.left = mx + 'px';
+    cursor.style.top = my + 'px';
+    rx += (mx - rx) * 0.12;
+    ry += (my - ry) * 0.12;
+    ring.style.left = rx + 'px';
+    ring.style.top = ry + 'px';
+    requestAnimationFrame(animCursor);
+  }
+  animCursor();
+  document.querySelectorAll('a, button, .evidence-placeholder, .media-item, .char-card').forEach(el => {
+    el.addEventListener('mouseenter', () => { cursor.style.transform = 'translate(-50%,-50%) scale(2.5)'; cursor.style.background = '#e76f51'; ring.style.width = '50px'; ring.style.height = '50px'; });
+    el.addEventListener('mouseleave', () => { cursor.style.transform = 'translate(-50%,-50%) scale(1)'; cursor.style.background = 'var(--green)'; ring.style.width = '36px'; ring.style.height = '36px'; });
+  });
+
+  // ─── Navbar scroll ───
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // ─── PARALLAX ENGINE ───
+  // Para modo plano, solo mantenemos la capa de cielo y sin movimiento.
+  const parallaxLayers = [];
+  document.querySelectorAll('[data-speed]').forEach(el => {
+    if (el.classList.contains('layer-sky')) {
+      parallaxLayers.push({ el, speed: 0 });
+    }
+  });
+
+  // Mantenemos referencias (siempre ocultas) para no romper el resto del código
+  const layerMoon = document.getElementById('layerMoon');
+  const layerFog  = document.getElementById('layerFog');
+  let mouseParallaxX = 0, mouseParallaxY = 0;
+  let targetMPX = 0, targetMPY = 0;
+
+  document.addEventListener('mousemove', e => {
+    targetMPX = (e.clientX / window.innerWidth  - 0.5) * 30;
+    targetMPY = (e.clientY / window.innerHeight - 0.5) * 20;
+  });
+
+  function updateParallax() {
+    const scrollY = window.scrollY;
+
+    // Scroll-based parallax for all layers inside hero
+    parallaxLayers.forEach(({ el, speed }) => {
+      const translateY = scrollY * speed;
+      el.style.transform = `translateY(${translateY}px)`;
+    });
+
+    // Mouse-based parallax (smooth lerp)
+    mouseParallaxX += (targetMPX - mouseParallaxX) * 0.06;
+    mouseParallaxY += (targetMPY - mouseParallaxY) * 0.06;
+
+    if (layerMoon) {
+      layerMoon.style.transform =
+        `translateX(calc(-50% + ${mouseParallaxX * 0.5}px)) translateY(${scrollY * 0.08 + mouseParallaxY * 0.4}px)`;
+    }
+    if (layerFog) {
+      layerFog.style.transform =
+        `translateY(${scrollY * 0.18 + mouseParallaxY * 0.3}px) translateX(${mouseParallaxX * 0.2}px)`;
+    }
+
+    requestAnimationFrame(updateParallax);
+  }
+  updateParallax();
+
+  // ─── Particles ───
+  const particlesEl = document.getElementById('particles');
+  const colors = ['#5f8f7a','#5c94e8','#c6dcf2'];
+  for (let i = 0; i < 28; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    const size = Math.random() * 3 + 1;
+    p.style.cssText = `
+      left:${Math.random()*100}%;
+      width:${size}px; height:${size}px;
+      animation-duration:${Math.random()*14+8}s;
+      animation-delay:${Math.random()*12}s;
+      background:${colors[Math.floor(Math.random()*colors.length)]};
+    `;
+    particlesEl.appendChild(p);
+  }
+
+  // ─── Rain ───
+  const rainEl = document.getElementById('rain');
+  const rainColors = ['rgba(92,148,232,0.8)', 'rgba(198,220,242,0.7)', 'rgba(95,143,122,0.6)'];
+  for (let i = 0; i < 50; i++) {
+    const drop = document.createElement('div');
+    drop.className = 'raindrop';
+    const length = Math.random() * 20 + 10;
+    const width = Math.random() * 2 + 1;
+    drop.style.cssText = `
+      left:${Math.random()*100}%;
+      width:${width}px; height:${length}px;
+      background: linear-gradient(to bottom, transparent, ${rainColors[Math.floor(Math.random()*rainColors.length)]});
+      animation-duration:${Math.random()*1+0.5}s;
+      animation-delay:${Math.random()*2}s;
+      opacity: ${Math.random()*0.5 + 0.3};
+    `;
+    rainEl.appendChild(drop);
+  }
+
+  // ─── Scroll reveal ───
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  // EDITADO: se agregó .equipo-card al observer para activar la animación drop-in al llegar a la sección
+  document.querySelectorAll('.fade-in, .week-card, .char-card, .media-item, .equipo-card').forEach(el => observer.observe(el));
+
+  // ═══════════════════════════════════════════════════════
+  // Sistema de audio para botones de personajes
+  // Lógica: un solo audio a la vez — detiene el anterior
+  // ═══════════════════════════════════════════════════════
+  let audioActivo = null;    // guarda el <audio> que está sonando
+  let btnActivo   = null;    // guarda el botón que está activo
+
+  // Función auxiliar: resetea un botón al estado "play"
+  function resetarBtn(btn) {
+    if (!btn) return;
+    btn.querySelector('.audio-icon-play').style.display  = '';      // muestra play
+    btn.querySelector('.audio-icon-pause').style.display = 'none';  // oculta pausa
+    btn.querySelector('.audio-btn-label').textContent    = 'Escuchar';
+    btn.classList.remove('playing'); // quita clase de estado activo
+  }
+
+  // Asigna el evento click a cada botón de audio
+  document.querySelectorAll('.char-audio-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      // El audio correspondiente está justo después del .char-audio-wrap
+      const card  = btn.closest('.char-card');          // card padre
+      const audio = card.querySelector('.char-audio');  // <audio> de esa card
+
+      // Si el botón pulsado ES el que ya está sonando → pausar
+      if (audioActivo === audio && !audio.paused) {
+        audio.pause();           // pausa el audio
+        resetarBtn(btnActivo);   // regresa el botón a estado "play"
+        audioActivo = null;
+        btnActivo   = null;
+        return;
+      }
+
+      // Si había otro audio sonando → detenerlo y resetear su botón
+      if (audioActivo && !audioActivo.paused) {
+        audioActivo.pause();
+        audioActivo.currentTime = 0; // rebobina al inicio
+        resetarBtn(btnActivo);
+      }
+
+      // Reproduce el nuevo audio
+      audio.currentTime = 0; // siempre desde el principio
+      audio.play();
+
+      // Actualiza referencias
+      audioActivo = audio;
+      btnActivo   = btn;
+
+      // Cambia el botón al estado "pause"
+      btn.querySelector('.audio-icon-play').style.display  = 'none'; // oculta play
+      btn.querySelector('.audio-icon-pause').style.display = '';      // muestra pausa
+      btn.querySelector('.audio-btn-label').textContent    = 'Pausar';
+      btn.classList.add('playing'); // agrega clase de estado activo
+
+      // Cuando el audio termina solo, resetea el botón automáticamente
+      audio.onended = () => {
+        resetarBtn(btn);
+        audioActivo = null;
+        btnActivo   = null;
+      };
+    });
+  });
+
+  // ═══════════════════════════════════════════════════════════════════
+  // CARRUSELES — función genérica usada por Gameplay y Media
+  // FIX del bug: los slides usan position:absolute dentro de un
+  // contenedor con height fija, así nunca colapsan ni saltan
+  // ═══════════════════════════════════════════════════════════════════
+
+  // ── PARTÍCULAS AL HACER CLICK EN FLECHA ──────────────────────────
+  // NOTA PARA VALENTINA: si no te gustan las partículas,
+  // elimina esta función completa (líneas marcadas ▼PARTÍCULAS▲)
+  // y quita las dos llamadas "lanzarParticulas(btn)" más abajo.
+  // En el CSS busca el bloque "/* ▼ PARTÍCULAS ▲ */" y bórralo también.
+  // ─────────────────────────────────────────────────────────────────
+  // ▼PARTÍCULAS▲
+  function lanzarParticulas(btn) {
+    const rect   = btn.getBoundingClientRect();  // posición del botón
+    const cx     = rect.left + rect.width  / 2;  // centro X
+    const cy     = rect.top  + rect.height / 2;  // centro Y
+    const colores = ['#5f8f7a','#5c94e8','#c6dcf2','#e76f51']; // colores del tema
+
+    for (let i = 0; i < 10; i++) {  // 10 partículas por click
+      const p = document.createElement('span');
+      p.className = 'flecha-particula';          // clase CSS para la partícula
+
+      // Posición inicial: centro del botón
+      p.style.left = cx + 'px';
+      p.style.top  = cy + 'px';
+
+      // Color aleatorio del tema
+      p.style.background = colores[Math.floor(Math.random() * colores.length)];
+
+      // Tamaño aleatorio entre 3 y 7px
+      const size = Math.random() * 4 + 3;
+      p.style.width  = size + 'px';
+      p.style.height = size + 'px';
+
+      // Dirección aleatoria: ángulo y distancia
+      const angle = Math.random() * Math.PI * 2;         // 360°
+      const dist  = Math.random() * 55 + 25;             // 25–80px
+      p.style.setProperty('--dx', Math.cos(angle) * dist + 'px');
+      p.style.setProperty('--dy', Math.sin(angle) * dist + 'px');
+
+      // Retraso escalonado para que no salgan todas a la vez
+      p.style.animationDelay = (i * 0.03) + 's';
+
+      document.body.appendChild(p);  // se añade al body para estar sobre todo
+      // Se elimina del DOM al terminar la animación (600ms)
+      setTimeout(() => p.remove(), 700);
+    }
+  }
+  // ▲PARTÍCULAS▲
+
+  // ── FUNCIÓN GENÉRICA DE CARRUSEL ─────────────────────────────────
+  // Recibe un objeto de configuración con los IDs del carrusel
+  function iniciarCarrusel(cfg) {
+    const track    = document.getElementById(cfg.trackId);
+    const prevBtn  = document.getElementById(cfg.prevId);
+    const nextBtn  = document.getElementById(cfg.nextId);
+    const dotsWrap = document.getElementById(cfg.dotsId);
+    const curSpan  = document.getElementById(cfg.curId);
+    const totSpan  = document.getElementById(cfg.totId);
+
+    if (!track) return; // si la sección no existe en esta página, salir
+
+    // Toma los slides directos hijos del track
+    const slides = Array.from(track.children);
+    const total  = slides.length;
+    let current  = 0;
+    let animando = false;
+
+    // Muestra el total en el contador
+    if (totSpan) totSpan.textContent = total;
+
+    // FIX BUG: altura fija del track para evitar colapso
+    // Usamos el primer slide como referencia de altura
+    function ajustarAltura() {
+      // Todos los slides tienen la misma altura; leemos el primero
+      const h = slides[0].scrollHeight;
+      track.style.height = h + 'px';
+    }
+
+    // Posiciona absolutamente todos los slides
+    function posicionarSlides() {
+      slides.forEach((s, i) => {
+        s.style.position = 'absolute'; // FIX: absolute evita el salto
+        s.style.top      = '0';
+        s.style.left     = '0';
+        s.style.width    = '100%';
+        // Solo el slide activo es visible
+        if (i === 0) {
+          s.style.opacity   = '1';
+          s.style.transform = 'translateX(0)';
+          s.style.zIndex    = '1';
+        } else {
+          s.style.opacity   = '0';
+          s.style.transform = 'translateX(100%)'; // fuera de vista a la derecha
+          s.style.zIndex    = '0';
+        }
+      });
+      ajustarAltura();
+    }
+    posicionarSlides();
+
+    // Genera dots dinámicamente
+    slides.forEach((_, i) => {
+      const dot = document.createElement('button');
+      dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+      dot.setAttribute('aria-label', `Ir al elemento ${i + 1}`);
+      dot.addEventListener('click', () => goTo(i));
+      dotsWrap.appendChild(dot);
+    });
+    const dots = Array.from(dotsWrap.querySelectorAll('.carousel-dot'));
+
+    // Función de navegación — FIX: usa position:absolute para que
+    // el slide saliente y entrante convivan sin mover el contenedor
+    function goTo(index, dir) {
+      if (animando || index === current) return;
+      animando = true;
+
+      // Pausa cualquier video en el slide actual
+      const vid = slides[current].querySelector('video');
+      if (vid) vid.pause();
+
+      // Dirección si no se especificó
+      const direction = dir !== undefined ? dir : (index > current ? 1 : -1);
+      const nextSlide = slides[index];
+      const curSlide  = slides[current];
+
+      // Coloca el próximo slide en su posición inicial (fuera, sin transición)
+      nextSlide.style.transition = 'none';
+      nextSlide.style.transform  = `translateX(${direction * 100}%)`;
+      nextSlide.style.opacity    = '0';
+      nextSlide.style.zIndex     = '2'; // encima del actual
+
+      void nextSlide.offsetWidth; // fuerza reflow para que el browser registre
+
+      // Activa la transición en ambos slides
+      const ease = 'cubic-bezier(0.4, 0, 0.2, 1)';
+      nextSlide.style.transition = `transform 0.5s ${ease}, opacity 0.45s ease`;
+      curSlide.style.transition  = `transform 0.5s ${ease}, opacity 0.45s ease`;
+
+      // Mueve ambos simultáneamente — FIX: el contenedor no cambia de tamaño
+      nextSlide.style.transform = 'translateX(0)';
+      nextSlide.style.opacity   = '1';
+      curSlide.style.transform  = `translateX(${-direction * 100}%)`;
+      curSlide.style.opacity    = '0';
+
+      setTimeout(() => {
+        // Limpia el slide saliente
+        curSlide.style.transition = 'none';
+        curSlide.style.transform  = 'translateX(100%)'; // lo manda al "banco"
+        curSlide.style.zIndex     = '0';
+        nextSlide.style.zIndex    = '1';
+
+        current  = index;
+        animando = false;
+
+        // Actualiza dots y contador
+        dots.forEach((d, i) => d.classList.toggle('active', i === current));
+        if (curSpan) curSpan.textContent = current + 1;
+
+        // Opacidad de flechas en los extremos
+        prevBtn.style.opacity = current === 0         ? '0.3' : '1';
+        nextBtn.style.opacity = current === total - 1 ? '0.3' : '1';
+        prevBtn.disabled      = current === 0;
+        nextBtn.disabled      = current === total - 1;
+      }, 500);
+    }
+
+    // Eventos de flechas con partículas
+    prevBtn.addEventListener('click', () => {
+      if (current > 0) {
+        lanzarParticulas(prevBtn); // ▼PARTÍCULAS▲ — quita esta línea para sin partículas
+        goTo(current - 1, -1);
+      }
+    });
+    nextBtn.addEventListener('click', () => {
+      if (current < total - 1) {
+        lanzarParticulas(nextBtn); // ▼PARTÍCULAS▲ — quita esta línea para sin partículas
+        goTo(current + 1, 1);
+      }
+    });
+
+    // Estado inicial de flechas
+    prevBtn.style.opacity = '0.3';
+    prevBtn.disabled      = true;
+  }
+
+
+  iniciarCarrusel({
+    trackId: 'media-track',
+    prevId:  'media-prev',
+    nextId:  'media-next',
+    dotsId:  'media-dots',
+    curId:   'media-current',
+    totId:   'media-total'
+  });
+
+</script>
+</body>
+</html>
