@@ -310,6 +310,10 @@ En cuanto a la página web, se cambió de plataforma de alojamiento (de Netlify 
       <div class="evidence-zone">
         <p class="evidence-label">· Evidencias · Imágenes & Videos ·</p>
           <div class="evidence-placeholder">
+            <video width="100%" height="100%" controls muted loop playsinline>
+              <source src="public/img/MAPA PELEA2media.mp4" type="video/mp4">
+              Tu navegador no soporta video.
+            </video>
           </div>
       </div>
     </div>
@@ -327,7 +331,6 @@ En cuanto a la página web, se cambió de plataforma de alojamiento (de Netlify 
 
 
 <!-- ══ SECCIÓN GAMEPLAY ══ -->
-<!-- id="gameplay" — el menú "Gameplay" apunta aquí -->
 <div class="section-wrap">
 <section id="gameplay">
 
@@ -340,17 +343,11 @@ En cuanto a la página web, se cambió de plataforma de alojamiento (de Netlify 
   <!-- EDITADO: se quitó el carrusel — ahora es un único video centrado -->
   <div class="gameplay-video-wrap fade-in">
     <div class="gameplay-video-inner">
-
-      <!-- ETIQUETA: pon aquí tu video -->
-      <!-- Para archivo local: cambia src="video/gameplay.mp4" -->
-      <!-- Para YouTube: reemplaza el <video> por:
-           <iframe src="https://www.youtube.com/embed/TU_ID"
-                   frameborder="0" allowfullscreen class="gameplay-iframe"></iframe> -->
       <video
         class="gameplay-video"
         controls
         preload="none"
-        src="video/gameplay.mp4">
+        src="public/img/GAMEPLAY.mp4">
         Tu navegador no soporta video HTML5.
       </video>
 
@@ -580,18 +577,15 @@ En cuanto a la página web, se cambió de plataforma de alojamiento (de Netlify 
         <div class="media-track" id="media-track">
 
           <!-- ── SLIDE 1 ── -->
-          <!-- Reemplaza el contenido de .media-slide-content con tu imagen/video -->
           <div class="media-slide active-slide">
             <div class="media-slide-content">
-              <!-- ETIQUETA: pon aquí tu imagen o video -->
-              <!-- Ejemplo imagen: <img src="img/captura1.jpg" alt="Gameplay"> -->
 
               <div class="media-slide-placeholder m1">
-                <video src="public/img/Modelos3DYWeb.mp4" controls></video>
+                <video src="public/img/MENU PRINCIPALmedia.mp4" controls></video>
               </div>
               <div class="media-slide-info">
-                <span class="media-slide-tag">Videos</span>
-                <span class="media-slide-title">Inicio del nivel — Sendero del Bosque</span>
+                <span class="media-slide-tag">Inicio e  Historia</span>
+                <span class="media-slide-title">Inicio del videojuego - Menú principal — Historia</span>
               </div>
             </div>
           </div>
@@ -600,16 +594,11 @@ En cuanto a la página web, se cambió de plataforma de alojamiento (de Netlify 
           <div class="media-slide">
             <div class="media-slide-content">
               <div class="media-slide-placeholder m2">
-                <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
-                  <rect width="600" height="340" fill="#040b1a"/>
-                  <circle cx="300" cy="130" r="70" fill="none" stroke="#5c94e8" stroke-opacity="0.1" stroke-width="30"/>
-                  <ellipse cx="300" cy="130" rx="20" ry="20" fill="#5c94e8" fill-opacity="0.3"/>
-                  <ellipse cx="300" cy="130" rx="6" ry="6" fill="#c6dcf2" fill-opacity="0.8"/>
-                </svg>
+                <video src="public/img/MENU DE PERSONAJEmedia.mp4" controls></video>
               </div>
               <div class="media-slide-info">
-                <span class="media-slide-tag">Encuentro</span>
-                <span class="media-slide-title">Akane — Emisaria del destino</span>
+                <span class="media-slide-tag">Menú</span>
+                <span class="media-slide-title">Menú de personaje</span>
               </div>
             </div>
           </div>
@@ -618,19 +607,11 @@ En cuanto a la página web, se cambió de plataforma de alojamiento (de Netlify 
           <div class="media-slide">
             <div class="media-slide-content">
               <div class="media-slide-placeholder m3">
-                <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
-                  <rect width="600" height="340" fill="#0e0804"/>
-                  <line x1="100" y1="280" x2="500" y2="60" stroke="#e76f51" stroke-opacity="0.3" stroke-width="4"/>
-                  <line x1="100" y1="280" x2="500" y2="60" stroke="#c6dcf2" stroke-opacity="0.08" stroke-width="12"/>
-                  <circle cx="460" cy="75" r="5" fill="#e76f51" fill-opacity="0.7"/>
-                  <circle cx="440" cy="95" r="3" fill="#e76f51" fill-opacity="0.5"/>
-                  <circle cx="475" cy="90" r="2" fill="#c6dcf2" fill-opacity="0.6"/>
-                  <circle cx="420" cy="65" r="2.5" fill="#c6dcf2" fill-opacity="0.4"/>
-                </svg>
+                <video src="public/img/MAPA PELEA.mp4" controls></video>
               </div>
               <div class="media-slide-info">
-                <span class="media-slide-tag">Combate</span>
-                <span class="media-slide-title">Efectos de Katana — Destellos de combate</span>
+                <span class="media-slide-tag">Mapa</span>
+                <span class="media-slide-title">Lugar de Combate</span>
               </div>
             </div>
           </div>
@@ -639,18 +620,11 @@ En cuanto a la página web, se cambió de plataforma de alojamiento (de Netlify 
           <div class="media-slide">
             <div class="media-slide-content">
               <div class="media-slide-placeholder m4">
-                <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
-                  <rect width="600" height="340" fill="#050c0a"/>
-                  <polygon points="60,340 95,140 130,340" fill="#040c10"/>
-                  <polygon points="120,340 165,110 210,340" fill="#060e12"/>
-                  <polygon points="390,340 435,130 480,340" fill="#040c10"/>
-                  <polygon points="460,340 505,150 550,340" fill="#060e12"/>
-                  <ellipse cx="300" cy="300" rx="120" ry="18" fill="#5f8f7a" fill-opacity="0.07"/>
-                </svg>
+                <video src="public/img/GAMEPLAYmedia.mp4" controls></video>
               </div>
               <div class="media-slide-info">
-                <span class="media-slide-tag">Escenario</span>
-                <span class="media-slide-title">El Bosque Sagrado — Nivel 01</span>
+                <span class="media-slide-tag">Combate</span>
+                <span class="media-slide-title">Efectos de Katana — Destellos de combate</span>
               </div>
             </div>
           </div>
@@ -659,15 +633,11 @@ En cuanto a la página web, se cambió de plataforma de alojamiento (de Netlify 
           <div class="media-slide">
             <div class="media-slide-content">
               <div class="media-slide-placeholder m5">
-                <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
-                  <rect width="600" height="340" fill="#040b1a"/>
-                  <text x="300" y="200" text-anchor="middle" font-family="serif" font-size="180" fill="#5c94e8" fill-opacity="0.06">刀</text>
-                  <rect x="0" y="260" width="600" height="1" fill="#5c94e8" fill-opacity="0.1"/>
-                </svg>
+                <video src="public/img/MAPA PRINCIPALmedia.mp4" controls></video>
               </div>
               <div class="media-slide-info">
-                <span class="media-slide-tag">Arte</span>
-                <span class="media-slide-title">Diseño de Personajes — Concept Art</span>
+                <span class="media-slide-tag">Escenario</span>
+                <span class="media-slide-title">Inicio del nivel — Sendero del Bosque</span>
               </div>
             </div>
           </div>
@@ -736,7 +706,7 @@ En cuanto a la página web, se cambió de plataforma de alojamiento (de Netlify 
           <!-- Nombre completo -->
           <h3 class="equipo-nombre">Harold Alexander<br>Arce Casanova</h3>
           <!-- Lo que hizo en el proyecto -->
-          <p class="equipo-hizo">Scripts de movimiento, animaciones, combate con katana, efectos de partículas y sistema de visión reducida.</p>
+          <p class="equipo-hizo">Scripts de movimiento, animaciones, combate con katana, efectos de partículas, sistema de visión reducida y Construcción de la atmósfera del nivel.</p>
         </div>
 
       </div>
@@ -771,7 +741,7 @@ En cuanto a la página web, se cambió de plataforma de alojamiento (de Netlify 
         <div class="equipo-overlay">
           <span class="equipo-rol">Diseño Narrativo & Assets</span>
           <h3 class="equipo-nombre">Juan Miguel<br>Gomez Moncada</h3>
-          <p class="equipo-hizo">Búsqueda y selección de assets visuales y sonoros. Construcción de la atmósfera del nivel.</p>
+          <p class="equipo-hizo">Búsqueda y selección de assets visuales y sonoros. Árbol de habilidades.</p>
         </div>
       </div>
     </div>

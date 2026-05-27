@@ -1533,7 +1533,7 @@
   font-size: 0.55rem;
   letter-spacing: 0.4em;
   text-transform: uppercase;
-  color: var(--green);
+  color: var(--light);
   opacity: 0.85;
   flex-shrink: 0;
 }
@@ -1543,32 +1543,24 @@
   font-family: 'Crimson Pro', serif;
   font-size: 0.95rem;
   font-style: italic;
-  color: rgba(198,220,242,0.5);
+  color: rgba(250, 250, 251, 0.5);
 }
 
-/* ▼ PARTÍCULAS ▲ ══════════════════════════════════════════════════ */
-/* NOTA PARA VALENTINA: para quitar las partículas de las flechas,   */
-/* borra todo este bloque desde "▼ PARTÍCULAS ▲" hasta "▲ FIN ▲"   */
-/* y en el HTML quita las dos líneas "lanzarParticulas(btn)"         */
-
-/* La partícula en sí: pequeño círculo que sale volando */
 .flecha-particula {
-  position: fixed;         /* fixed para estar sobre todo el contenido */
-  pointer-events: none;    /* no interfiere con clicks */
+  position: fixed;    
+  pointer-events: none;    
   border-radius: 50%;
-  transform: translate(-50%, -50%); /* centrada en el punto de origen */
-  z-index: 9999;           /* encima de todo */
+  transform: translate(-50%, -50%); 
+  z-index: 9999;          
   animation: particulaVolar 0.65s ease-out forwards;
 }
 
-/* Animación: sale del centro, se expande y desaparece */
 @keyframes particulaVolar {
   0% {
     transform: translate(-50%, -50%) scale(1);
     opacity: 1;
   }
   100% {
-    /* --dx y --dy son variables CSS seteadas por JS (dirección aleatoria) */
     transform: translate(
       calc(-50% + var(--dx)),
       calc(-50% + var(--dy))
@@ -1582,9 +1574,8 @@
 /* EDITADO: Gameplay — reproductor único, sin carrusel                 */
 /* ═══════════════════════════════════════════════════════════════════ */
 
-/* Contenedor externo — centrado, ancho generoso pero no full screen */
 .gameplay-video-wrap {
-  max-width: 900px;          /* no ocupa toda la pantalla */
+  max-width: 900px;       
   margin: 50px auto 0;
   padding: 0 20px;
 }
@@ -1593,13 +1584,11 @@
 .gameplay-video-inner {
   position: relative;
   border: 1px solid rgba(95,143,122,0.35);
-  background: transparent;   /* fondo transparente — se ve la imagen de fondo */
+  background: transparent;  
   overflow: hidden;
-  /* Sombra verde sutil para darle presencia */
   box-shadow: 0 0 40px rgba(95,143,122,0.08), 0 20px 60px rgba(0,0,0,0.3);
 }
 
-/* Acento ornamental arriba-izquierda (mismo estilo que week-cards) */
 .gameplay-video-inner::before {
   content: '';
   position: absolute; top: 0; left: 0;
@@ -1619,8 +1608,8 @@
 .gameplay-video {
   width: 100%;
   display: block;
-  aspect-ratio: 16 / 9;    /* proporción estándar */
-  background: #000;         /* negro si el video no carga */
+  aspect-ratio: 16 / 9;   
+  background: #000;    
   object-fit: cover;
 }
 
